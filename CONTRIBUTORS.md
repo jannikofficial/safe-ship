@@ -11,8 +11,12 @@ The authors below did not contribute to `safe-ship` itself. They are credited be
 - **Matt Pocock** — engineering skills
 - **Emil Kowalski** — Apple-style design
 - **blader** — Humanizer
+- **Lemomo** ([lemomo-ai](https://github.com/lemomo-ai)) — Lemo-Opuscar
+- **Google** ([elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)) — Elephant-Goldfish
+- **Panniantong** — Agent Reach
 - **Anthropic** — Claude Code setup
 - **Microsoft / Playwright team** — Playwright
+- **chopratejas** / **roman-ryzenadvanced** — Headroom
 - **Corey Haines** (@coreyhaines31) — marketing skill
 
 If you are one of the authors above and would prefer different wording, a direct link, or removal, open an issue and it will be updated.

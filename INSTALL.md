@@ -9,12 +9,12 @@ If a link below is stale or you know a canonical source I missed, open a PR.
 | Engineering skills | Matt Pocock | <https://github.com/mattpocock> — search for `claude-skills` or `ai-rules` in his repos |
 | Apple-style design | Emil Kowalski | <https://github.com/emilkowalski> |
 | Humanizer | blader | <https://github.com/blader> |
-| Lemo-Opuscar | (unresolved) | Author/repo not identified — if you have the link, open a PR and I'll add it |
-| Elephant-Goldfish | (unresolved) | Author/repo not identified |
-| Agent reach | (unresolved) | Author/repo not identified |
+| Lemo-Opuscar | Lemomo | <https://github.com/lemomo-ai/lemo-opuscar> — Claude Code skill for making short films in code with Opus 5.5 (MIT · CC BY 4.0). Install via `claude plugin marketplace add lemomo-ai/lemo-opuscar` then `claude plugin install lemo-opuscar@lemolab`. |
+| Elephant-Goldfish | Google | <https://github.com/google/elephant-goldfish-model> — adversarial review pattern for coding agents (Apache-2.0). Install via `claude plugin marketplace add google/elephant-goldfish-model` then `claude plugin install egm@egm`. |
+| Agent Reach | Panniantong | <https://github.com/Panniantong/Agent-Reach> — lets agents read YouTube, X, Reddit, GitHub etc. without API keys. English-language fork (MIT) at <https://github.com/Stephen-Garner/steves-agent-reach>. |
 | Claude Code setup | Anthropic | <https://docs.claude.com/en/docs/claude-code> |
 | Playwright | Microsoft | `npm i -D @playwright/test` — or Playwright's own MCP: <https://github.com/microsoft/playwright-mcp> |
-| Headroom | (unresolved) | Could refer to several things — open a PR with the correct source |
+| Headroom | chopratejas / roman-ryzenadvanced | Token-reduction for coding agents. Upstream library/proxy: <https://github.com/chopratejas/headroom>. Portable skill form (CLAUDE.md rules only): <https://github.com/roman-ryzenadvanced/headroom-skill>. |
 | Marketing | Corey Haines | <https://github.com/coreyhaines31> |
 
 ## Why individual install, not bundle
