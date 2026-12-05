@@ -10,7 +10,7 @@ It covers the stuff that breaks when a real user shows up: scripts in usernames,
 
 ```bash
 mkdir -p ~/.claude/skills/safe-ship
-curl -fsSL https://raw.githubusercontent.com/<your-user>/safe-ship/main/SKILL.md \
+curl -fsSL https://raw.githubusercontent.com/jannikofficial/safe-ship/main/SKILL.md \
   -o ~/.claude/skills/safe-ship/SKILL.md
 ```
 
